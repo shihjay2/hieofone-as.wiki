@@ -7,3 +7,6 @@
 
 3. Click on Create a New App
 ![](https://cloud.noshchartingsystem.com/epic2.png)
+
+4. Under APPLICATION NAME, name your NOSH anything you want.  Under PUBLIC DOCUMENTATION, add `https://github.com/shihjay2/nosh-in-a-box/wiki`, for REDIRECT URLS, add `https://<your_nosh_domain>/nosh/fhir_connect_response`, and select all for FHIR API Scope.  Once saved, it should look like this:
+![](https://cloud.noshchartingsystem.com/epic3.png)
