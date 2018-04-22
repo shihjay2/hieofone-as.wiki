@@ -29,3 +29,11 @@ sudo curl -o install.sh https://raw.githubusercontent.com/shihjay2/hieofone-dire
 sudo chmod +x install.sh
 sudo bash install.sh
 ```
+
+#### Get a [Let's Encrypt](https://letsencrypt.org/) SSL certificate
+```
+cd /usr/local/bin
+wget https://dl.eff.org/certbot-auto
+chmod a+x /usr/local/bin/certbot-auto
+./certbot-auto --apache -d <your_domain>
+```
