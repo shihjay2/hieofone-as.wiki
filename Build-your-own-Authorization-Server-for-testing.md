@@ -6,34 +6,33 @@ You can build your own authorization server for testing.
 
 #### HIE of One Authorization Server only
 ```
-sudo curl -o install.sh https://raw.githubusercontent.com/shihjay2/hieofone-as/master/droplet-as-only-install.sh
-sudo chmod +x install.sh
-sudo bash install.sh
+curl -o install.sh https://raw.githubusercontent.com/shihjay2/hieofone-as/master/droplet-as-only-install.sh
+chmod +x install.sh
+bash install.sh
 ```
 #### pNOSH (Patient NOSH ChartingSystem Health Record) only
 ```
-sudo curl -o install.sh https://raw.githubusercontent.com/shihjay2/nosh2/master/droplet-pnosh-install.sh
-sudo chmod +x install.sh
-sudo bash install.sh
+curl -o install.sh https://raw.githubusercontent.com/shihjay2/nosh2/master/droplet-pnosh-install.sh
+chmod +x install.sh
+bash install.sh
 ```
 #### HIE of One Authorization Server and pNOSH together
 ```
-sudo curl -o https://raw.githubusercontent.com/shihjay2/hieofone-as/master/droplet-as-pnosh-install.sh
-sudo chmod +x install.sh
-sudo bash install.sh
+curl -o https://raw.githubusercontent.com/shihjay2/hieofone-as/master/droplet-as-pnosh-install.sh
+chmod +x install.sh
+bash install.sh
 ```
 
 #### HIE of One Directory only
 ```
-sudo curl -o install.sh https://raw.githubusercontent.com/shihjay2/hieofone-directory/master/droplet-directory-install.sh
-sudo chmod +x install.sh
-sudo bash install.sh
+curl -o install.sh https://raw.githubusercontent.com/shihjay2/hieofone-directory/master/droplet-directory-install.sh
+chmod +x install.sh
+bash install.sh
 ```
 
 #### Get a [Let's Encrypt](https://letsencrypt.org/) SSL certificate
 ```
-cd /usr/local/bin
-wget https://dl.eff.org/certbot-auto
-chmod a+x /usr/local/bin/certbot-auto
-./certbot-auto --apache -d <your_domain>
+curl -o ssl-install.sh https://raw.githubusercontent.com/shihjay2/hieofone-as/master/ssl-install.sh
+chmod +x ssl-install.sh
+bash ssl-install.sh
 ```
